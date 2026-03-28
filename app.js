@@ -4,7 +4,7 @@ var path = require('path');
 var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 var expressSession = require('express-session');
-const mongoose = require("mongoose"); // ✅ ADD THIS
+const mongoose = require("mongoose");
 
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
@@ -13,9 +13,9 @@ const passport = require('passport');
 var app = express();
 
 
-// ✅ ✅ MONGODB CONNECTION (MOST IMPORTANT)
-mongoose.connect("mongodb://127.0.0.1:27017/instaclone")
-  .then(() => console.log("✅ MongoDB connected"))
+// ✅ ✅ MONGODB ATLAS CONNECTION (UPDATED)
+mongoose.connect("mongodb+srv://payal:payal123@cluster0.br3t5ot.mongodb.net/instaclone")
+  .then(() => console.log("✅ DB connected"))
   .catch(err => console.log("❌ DB error:", err));
 
 
